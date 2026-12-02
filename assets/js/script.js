@@ -6,7 +6,7 @@
    whatsappNumber: country code + number, digits only. Example for India: "919876543210"
    Leave it empty ("") until you have added the real number. */
 const CONFIG = {
-    whatsappNumber: ""
+    whatsappNumber: "918610794167"
 };
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -132,3 +132,54 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 });
+
+
+/* ==========================================================================
+   Motion: scroll reveals, progress bar, header shrink, hero parallax.
+   Everything is skipped for visitors who prefer reduced motion.
+   ========================================================================== */
+(function () {
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var header = document.querySelector(".site-header");
+    var bar = document.querySelector(".progress");
+
+    function onScroll() {
+        var y = window.pageYOffset || document.documentElement.scrollTop;
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        if (bar && h > 0) bar.style.transform = "scaleX(" + Math.min(1, y / h) + ")";
+        if (header) header.classList.toggle("is-scrolled", y > 24);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    var targets = document.querySelectorAll(
+        ".section-head, .tile, .cat, .svc-card, .feat-grid > li, .svc-grid > li, .strip img, .trio img, .shot, .steps li, .inc-list li, .commit, .faq details, .contact-list li, .form-panel, .principles li, .split-media, .split > div:last-child, .seo-block > div, .plist, .pager a, .banner-inner"
+    );
+    if (calm || !("IntersectionObserver" in window)) {
+        targets.forEach(function (el) { el.classList.add("is-in"); });
+        return;
+    }
+    targets.forEach(function (el) {
+        el.setAttribute("data-reveal", "");
+        var sibs = el.parentElement ? Array.prototype.slice.call(el.parentElement.children) : [];
+        el.style.setProperty("--d", Math.min(sibs.indexOf(el), 6) * 90 + "ms");
+    });
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+        });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    targets.forEach(function (el) { io.observe(el); });
+
+    /* Gentle parallax on the hero lens (mouse devices only) */
+    var lens = document.querySelector(".hero-lens .lens");
+    if (lens && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        var hero = document.querySelector(".hero");
+        hero.addEventListener("mousemove", function (e) {
+            var r = hero.getBoundingClientRect();
+            var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+            lens.style.transform = "translate(" + (x * 16) + "px," + (y * 12) + "px)";
+        });
+        hero.addEventListener("mouseleave", function () { lens.style.transform = ""; });
+    }
+})();

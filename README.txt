@@ -2,31 +2,31 @@ PEACE CLICKERZ PHOTOGRAPHY - WEBSITE
 ====================================
 
 HOW TO OPEN
-  Double-click index.html. No installation or server needed.
-  To put it online, upload the whole "peace" folder to your hosting.
+  Double-click index.html. No installation needed
+  (internet is needed to show fonts and icons).
+  To put it online, upload the CONTENTS of the "peace2" folder to your hosting.
 
-THINGS TO EDIT
+PAGES
+  index.html, about.html, portfolio.html, services.html, contact.html
+  services/  5 individual pages: wedding photography, engagement photography,
+             puberty function photography, birthday photography,
+             wedding videography.  All other services are listed on services.html.
 
-1) WhatsApp number  (assets/js/script.js, top of file)
-     whatsappNumber: ""   ->   whatsappNumber: "919876543210"
-   Use the country code + number, digits only. Once set, the enquiry form
-   opens WhatsApp with the details filled in, and a floating WhatsApp
-   button appears on every page.
+CONTACT DETAILS (already set)
+  Calls: 90801 98734, 9500904827 | WhatsApp: 86107 94167
+  Email: peaceclickerz05@gmail.com
 
-2) Social media links  (footer in each .html file)
-   Find href="#" next to Instagram / Facebook / YouTube and paste your links.
+SEO CHECKLIST  (do this after the site is online)
+  1. In sitemap.xml and robots.txt, replace https://www.yourwebsite.com/
+     with your real website address. Also replace it inside the JSON-LD blocks if you add a url.
+  2. Create a free Google Business Profile for "Peace Clickerz Photography" with the
+     same name, phone numbers and the Kovilpalayam address. This matters most for
+     "photographer near me" and "photographers in Coimbatore" searches.
+  3. Add the site to Google Search Console and submit sitemap.xml.
+  4. Replace the sample photos with your own work, and keep the descriptive
+     file names and alt text (for example wedding-photography-coimbatore.webp).
+  5. Add your Instagram / Facebook / YouTube links in the footer (href="#").
+  6. Ask happy clients for Google reviews.
 
-3) Photos
-   The photos are sample images from Unsplash. To use your own, save them in
-   assets/images/ and replace each https://images.unsplash.com/... address
-   with, for example, assets/images/wedding-01.jpg.
-   Portfolio photos have two addresses: src (small) and data-full (large view).
-
-4) Colours
-   All colours are at the top of assets/css/style.css (the :root block).
-
-FILES
-  index.html, about.html, services.html, portfolio.html, contact.html
-  assets/css/style.css     design
-  assets/js/script.js      menu, portfolio filter + viewer, WhatsApp form
-  assets/images/           logo files and favicon
+OTHER
+  Colours: top of assets/css/style.css.  WhatsApp number: top of assets/js/script.js.

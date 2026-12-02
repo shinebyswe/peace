@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.yourwebsite.com/index.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/about.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/portfolio.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/services.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/contact.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/services/wedding-photography.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/services/engagement-photography.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/services/puberty-function-photography.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/services/birthday-photography.html</loc></url>
+  <url><loc>https://www.yourwebsite.com/services/wedding-videography.html</loc></url>
+</urlset>
