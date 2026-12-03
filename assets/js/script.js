@@ -6,7 +6,7 @@
    whatsappNumber: country code + number, digits only. Example for India: "919876543210"
    Leave it empty ("") until you have added the real number. */
 const CONFIG = {
-    whatsappNumber: "918610794167"
+    whatsappNumber: "919080198734"
 };
 
 document.addEventListener("DOMContentLoaded", function () {
