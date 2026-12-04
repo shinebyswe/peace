@@ -742,3 +742,14 @@ img, svg, video { max-width: 100%; }
     .jump a { padding: .5rem .95rem; font-size: .95rem; }
 }
 @media (hover: none) { .cat:hover, .svc-card:hover, .tile:hover > img { transform: none; } }
+
+
+/* Header bar: one number, separate call + WhatsApp icons */
+.topbar-links { align-items: center; gap: .55rem; }
+.topbar-ico { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; border: 1px solid rgba(53, 230, 247, .5); color: var(--aqua); font-size: .85rem; transition: background-color .2s, color .2s, border-color .2s; }
+.topbar-ico i { margin: 0; color: inherit; }
+.topbar-ico:hover { background: var(--aqua); color: #03070c; }
+.topbar-ico--wa { border-color: rgba(37, 211, 102, .6); color: #25d366; }
+.topbar-ico--wa:hover { background: #25d366; color: #03070c; border-color: #25d366; }
+.topbar-num { margin-left: .2rem; font-weight: 700; color: #fff; letter-spacing: .02em; }
+.footer-contact a[href^="tel"], .footer-contact a[href*="wa.me"] { white-space: nowrap; }
